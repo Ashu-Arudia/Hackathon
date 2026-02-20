@@ -1,5 +1,4 @@
-import { useEffect, useState } from "react";
-import { useRouter } from "expo-router";
+import "react-native-reanimated";
 import { Slot } from "expo-router";
 import { GestureHandlerRootView } from "react-native-gesture-handler";
 import "../global.css";
