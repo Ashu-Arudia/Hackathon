@@ -18,14 +18,28 @@ const reelsData = [
     id: "1",
     video: require("../../assets/videos/vid.mp4"),
     username: "SharmaChaat",
-    caption: "Best pani puri in town 😍",
+    caption: "Best pani puri in town ",
     profile: "https://i.pravatar.cc/150?img=3",
   },
   {
     id: "2",
-    video: require("../../assets/videos/vid.mp4"),
+    video: require("../../assets/videos/vid1.mp4"),
     username: "RajuMomos",
-    caption: "Hot & spicy momos 🔥",
+    caption: "Hot & spicy momos ",
+    profile: "https://i.pravatar.cc/150?img=4",
+  },
+  {
+    id: "3",
+    video: require("../../assets/videos/vid2.mp4"),
+    username: "RajuMomos",
+    caption: "Hot & spicy momos ",
+    profile: "https://i.pravatar.cc/150?img=4",
+  },
+  {
+    id: "4",
+    video: require("../../assets/videos/vid3.mp4"),
+    username: "RajuMomos",
+    caption: "Hot & spicy momos ",
     profile: "https://i.pravatar.cc/150?img=4",
   },
 ];
@@ -36,7 +50,6 @@ function ReelItem({ item, isActive, bottomOffset }: any) {
   React.useEffect(() => {
     player.loop = true;
     player.muted = true;
-
     if (isActive) {
       player.play();
     } else {
@@ -116,8 +129,7 @@ export default function ReelsScreen() {
   const [activeIndex, setActiveIndex] = useState(0);
   const insets = useSafeAreaInsets();
 
-  // Approximate tab bar height when present; adjust overlay by safe area too
-  const TAB_BAR_HEIGHT = 56; // typical Android; iOS will add insets.bottom below
+  const TAB_BAR_HEIGHT = 56;
   const bottomOffset = TAB_BAR_HEIGHT + insets.bottom;
 
   const onViewableItemsChanged = useRef(({ viewableItems }: any) => {

@@ -17,6 +17,7 @@ export default function CustomerTabs() {
         },
       }}
     >
+      {/* Home */}
       <Tabs.Screen
         name="home"
         options={{
@@ -30,12 +31,13 @@ export default function CustomerTabs() {
         }}
       />
 
+      {/* Chat (Replacing Shops) */}
       <Tabs.Screen
-        name="shops"
+        name="chat"
         options={{
           tabBarIcon: ({ color, focused }) => (
             <Ionicons
-              name={focused ? "storefront" : "storefront-outline"}
+              name={focused ? "chatbubble" : "chatbubble-outline"}
               size={26}
               color={color}
             />
@@ -43,6 +45,7 @@ export default function CustomerTabs() {
         }}
       />
 
+      {/* Reels (Center Button) */}
       <Tabs.Screen
         name="reels"
         options={{
@@ -64,6 +67,7 @@ export default function CustomerTabs() {
         }}
       />
 
+      {/* Profile */}
       <Tabs.Screen
         name="profile"
         options={{
