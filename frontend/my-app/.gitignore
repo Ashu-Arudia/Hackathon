@@ -9,7 +9,7 @@ dist/
 web-build/
 expo-env.d.ts
 
-./videos
+frontend/my-app/assets/videos/*.mp4
 
 # Native
 .kotlin/
