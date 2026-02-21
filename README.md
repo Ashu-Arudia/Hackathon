@@ -343,7 +343,7 @@ Then display in README:
 
 ---
 
-✅ If you want, I can also generate:
+If you want, I can also generate:
 
 - GitHub repo description
 
