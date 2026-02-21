@@ -72,7 +72,6 @@ const demoReviews = [
     comment: "Great quality products. Highly recommend!",
   },
 ];
-
 export default function HomeScreen() {
   const [categories, setCategories] = useState<Category[]>([]);
   const [loading, setLoading] = useState(false);
@@ -183,7 +182,6 @@ export default function HomeScreen() {
           <Text className="text-gray-600 mt-1">{review.comment}</Text>
         </View>
       ))}
-
       <View className="h-10" />
     </ScrollView>
   );
