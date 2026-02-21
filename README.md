@@ -9,48 +9,48 @@ A hyperlocal marketplace platform that connects nearby customers with street ven
 ### 👤 Vendor Profile
 
 - Shop banner
-    
+
 - Profile image
-    
+
 - Shop details
-    
+
 - Rating + reviews
-    
+
 - Experience & stats
-    
+
 - Share shop
-    
+
 
 ### 🛍 Product Catalog
 
 - Category-wise vendors
-    
+
 - Vendor-wise products
-    
+
 - Nested product data
-    
+
 - Real-time availability
-    
+
 
 ### ⭐ Reviews System
 
 - Customer ratings
-    
+
 - Comments
-    
+
 - Vendor reputation scoring
-    
+
 
 ### 🎬 Media Support
 
 - Product images
-    
+
 - Product videos
-    
+
 - Static media serving
-    
+
 - Optimized delivery to frontend
-    
+
 
 ---
 
@@ -59,25 +59,25 @@ A hyperlocal marketplace platform that connects nearby customers with street ven
 **Backend**
 
 - FastAPI
-    
+
 - SQLAlchemy (Async ORM)
-    
+
 - PostgreSQL
-    
+
 - Pydantic
-    
+
 
 **Frontend (planned / connected)**
 
 - React / React Native
-    
+
 
 **Media Handling**
 
 - Static files server via FastAPI
-    
+
 - CDN-ready structure
-    
+
 
 ---
 
@@ -102,15 +102,15 @@ Customers
 This project follows **production-ready database design principles**:
 
 - normalized tables
-    
+
 - strict foreign keys
-    
+
 - async queries
-    
+
 - scalable structure
-    
+
 - modular API routes
-    
+
 
 ---
 
@@ -239,15 +239,15 @@ Example Response Structure:
 ## ⚡ Performance Optimizations Used
 
 - selectinload relationships
-    
+
 - async DB session
-    
+
 - indexed foreign keys
-    
+
 - minimal response payload
-    
+
 - lazy loading avoided
-    
+
 
 ---
 
@@ -290,21 +290,21 @@ http://127.0.0.1:8000/docs
 ## 🔮 Future Improvements
 
 - 🔍 Search vendors
-    
+
 - 📍 Nearby vendors (Geo queries)
-    
+
 - ❤️ Favorites
-    
+
 - 🛒 Cart system
-    
+
 - 💳 Payment gateway
-    
+
 - 📈 Analytics dashboard
-    
+
 - 🔔 Notifications
-    
+
 - 📱 Mobile app
-    
+
 
 ---
 
@@ -339,19 +339,19 @@ Then display in README:
 
 ---
 
-✅ **Your README is now production-grade and startup-level professional.**
+**Your README is now production-grade and startup-level professional.**
 
 ---
 
 ✅ If you want, I can also generate:
 
 - GitHub repo description
-    
+
 - project tagline
-    
+
 - LinkedIn project description
-    
+
 - resume project section
-    
+
 
 Just say **“make portfolio version”** 😎
